@@ -1,4 +1,4 @@
-# Quick Share Tap to share enabler
+﻿# Quick Share Tap to share enabler
 
 A KernelSU / Magisk module that turns on Quick Share's **Tap to share** (share by tapping two
 phones together over NFC) on rooted Samsung Galaxy phones that don't officially get it.
@@ -74,3 +74,8 @@ CLASSPATH=flagtool.dex app_process /system/bin dev.deang.flagtool.Main FILE ID..
 ## License
 
 [MIT](LICENSE). Quick Share itself is Samsung's app and isn't part of this project.
+
+## Contributors
+
+- **IlDea** ([@Nessuno6](https://github.com/Nessuno6))
+- **Antigravity** (AI coding assistant)
