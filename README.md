@@ -73,7 +73,7 @@ CLASSPATH=flagtool.dex app_process /system/bin dev.deang.flagtool.Main FILE ID..
 
 ## License
 
-[MIT](LICENSE). Quick Share itself is Samsung's app and isn't part of this project.
+[MITNC-1.0](LICENSE). Quick Share itself is Samsung's app and isn't part of this project.
 
 ## Contributors
 
